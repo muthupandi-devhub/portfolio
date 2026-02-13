@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+}
+body{
+
+  font-family: "Jost", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+.container{
+    padding: 50px;
+   
+}
+.section{
+    background-color: black;
+    color:white;
+    padding: 20px;
+}
+.section__contact{
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display:inline-block;
+    margin-top:10px;
+    border-radius: 10px;
+}
+.section__name{
+    font-size: 50px;
+}
+.section__role{
+    font-size: 25px;
+}
+
+.section__two, .section__three,.section-four,.section__five{
+    margin-top:20px;
+}
+.section__two__desc, .section__three__desc,.section-four__desc.section__five{
+    margin-top: 10px;
+}
+.section__five{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.section__five a{
+    color: skyblue;
+}
+
+.section__three__desc li, .section__four__desc{
+    list-style: none;
+}
+
+.section__three{
+    background-color: rgb(143, 32, 228);
+    display:inline-block;
+    padding: 20px;
+    height: 200px;
+    border-radius:20px ;
+    vertical-align:top;
+}
+.section__four{
+   background-color: rgb(228, 81, 32);
+    display:inline-block;
+    padding: 20px;
+    height: 200px;
+    border-radius:20px ;
+    vertical-align:top;
+    position: relative;
+    top: 20px;
+}
+
+.contact__section{
+    margin-top: 20px;
+}
+.contact__section__input,.contact__section__textarea{
+    margin-top: 10px;
+}
+.contact__section__text{
+    font-weight: bold;
+}
+.contact__section__input{
+    padding: 10px;
+    padding-bottom: 0;
+    padding-left: 0;
+    border: none;
+    border-bottom: 1px solid rgb(73, 73, 73);
+}
+
+.contact__section__submit{
+    padding: 5px 10px;
+    background-color: red;
+    border-radius:5px ;
+  
+}
+
+
+
