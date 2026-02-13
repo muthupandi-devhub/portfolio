@@ -39,6 +39,7 @@ https://your-username.github.io/portfolio/
 ```
 portfolio/
 │── index.html
+│── contact.html
 │── style.css
 
 
